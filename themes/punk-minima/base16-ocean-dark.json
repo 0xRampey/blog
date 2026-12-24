@@ -1,0 +1,16 @@
+{
+  "name": "base16-ocean-dark",
+  "type": "dark",
+  "colors": {
+    "editor.background": "#2b303b",
+    "editor.foreground": "#c0c5ce"
+  },
+  "tokenColors": [
+    { "scope": "comment", "settings": { "foreground": "#65737e" } },
+    { "scope": "variable, entity.name.variable", "settings": { "foreground": "#bf616a" } },
+    { "scope": "constant", "settings": { "foreground": "#d08770" } },
+    { "scope": "string", "settings": { "foreground": "#a3be8c" } },
+    { "scope": "entity.name.function", "settings": { "foreground": "#8fa1b3" } },
+    { "scope": "storage, keyword, entity.name.type, support.type", "settings": { "foreground": "#b48ead" } }
+  ]
+}

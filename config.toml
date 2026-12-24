@@ -1,9 +1,7 @@
 # The site title and description; used in feeds by default.
 title = "Thinking, Slow"
-sub_title = "Thoughts on the intersection of technology and society"
 
-# The URL the site will be built for
-base_url = "https://thinking-slow.eth.limo/"
+base_url = "/"
 
 # Whether to automatically compile all Sass files in the sass directory
 compile_sass = true
@@ -16,13 +14,12 @@ taxonomies = [{ name = "tags" }]
 
 default_language = "en"
 
-[markdown]
-# Whether to do syntax highlighting
-# Theme can be customised by setting the `highlight_theme` variable to a theme supported by Zola
-highlight_code = true
-# highlight_theme = "OneHalfLight"
+[markdown.highlighting]
+theme = "base16-ocean-dark"
+extra_themes = ["themes/punk-minima/base16-ocean-dark.json"]
 
 [extra]
+sub_title = "Thoughts on the intersection of technology and society"
 # Put all your custom variables here
 # control dark mode: auto | dark | toggle
 mode = "toggle"

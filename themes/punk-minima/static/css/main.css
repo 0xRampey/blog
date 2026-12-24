@@ -329,6 +329,14 @@ pre code[class*="language-"] {
     -webkit-overflow-scrolling: touch;
 }
 
+pre.giallo .giallo-l {
+    display: inline-block;
+    min-height: 1lh;
+    width: 100%;
+    vertical-align: top;
+}
+
+pre.giallo code[data-lang]::before,
 pre code[class*="language-"]::before {
     background: black;
     border-radius: 0 0 0.25rem 0.25rem;
@@ -384,6 +392,7 @@ pre code[class*="language-css"]::before {
     color: black;
 }
 
+pre.giallo code[data-lang="go"]::before,
 pre code[class*="language-go"]::before {
     content: "Go";
     background: cyan;

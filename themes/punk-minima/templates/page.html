@@ -1,7 +1,7 @@
 {% extends "index.html" %}
 
 {% block main_content %}
-    {{ post_macros::content(page=page, extra=config.extra)}}
+    {{ <content page={page} labels={config.extra.translations[lang][0]} /> }}
 
 <script src="https://utteranc.es/client.js"
         repo="0xRampey/blog"
